@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GallangherProbabilityCalculator", "GallangherProbabilityCalculator\GallangherProbabilityCalculator.csproj", "{F33BD034-04A8-4F98-964A-A3014ECB3B43}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GallangherProbabilityCalculator.Business", "GallangherProbabilityCalculator.Business\GallangherProbabilityCalculator.Business.csproj", "{53767AE3-48D8-4BB8-BC59-55090096B002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GallangherProbabilityCalculator.Common", "GallangherProbabilityCalculator.Common\GallangherProbabilityCalculator.Common.csproj", "{9EAD17FD-769B-4E41-BB87-A8044F5DAB63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GallangherProbabilityCalculator.Business.Tests", "GallangherProbabilityCalculator.Business.Tests\GallangherProbabilityCalculator.Business.Tests.csproj", "{194257C4-E94A-4F4D-AC18-406C536324DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F33BD034-04A8-4F98-964A-A3014ECB3B43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F33BD034-04A8-4F98-964A-A3014ECB3B43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F33BD034-04A8-4F98-964A-A3014ECB3B43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F33BD034-04A8-4F98-964A-A3014ECB3B43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53767AE3-48D8-4BB8-BC59-55090096B002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53767AE3-48D8-4BB8-BC59-55090096B002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53767AE3-48D8-4BB8-BC59-55090096B002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53767AE3-48D8-4BB8-BC59-55090096B002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EAD17FD-769B-4E41-BB87-A8044F5DAB63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EAD17FD-769B-4E41-BB87-A8044F5DAB63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EAD17FD-769B-4E41-BB87-A8044F5DAB63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EAD17FD-769B-4E41-BB87-A8044F5DAB63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{194257C4-E94A-4F4D-AC18-406C536324DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{194257C4-E94A-4F4D-AC18-406C536324DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{194257C4-E94A-4F4D-AC18-406C536324DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{194257C4-E94A-4F4D-AC18-406C536324DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/bin/Debug/net9.0/GallangherProbabilityCalculator.Business.deps.json
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/bin/Debug/net9.0/GallangherProbabilityCalculator.Business.dll
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/bin/Debug/net9.0/GallangherProbabilityCalculator.Business.pdb
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/GallangherProbabilityCalculator.Business.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/GallangherProbabilityCalculator.Business.AssemblyInfoInputs.cache
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/GallangherProbabilityCalculator.Business.AssemblyInfo.cs
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/GallangherProbabilityCalculator.Business.csproj.CoreCompileInputs.cache
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/GallangherProbabilityCalculator.Business.dll
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/refint/GallangherProbabilityCalculator.Business.dll
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/GallangherProbabilityCalculator.Business.pdb
+/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/Debug/net9.0/ref/GallangherProbabilityCalculator.Business.dll

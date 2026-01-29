@@ -1,0 +1,151 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business.Tests/GallangherProbabilityCalculator.Business.Tests.csproj": {}
+  },
+  "projects": {
+    "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business.Tests/GallangherProbabilityCalculator.Business.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business.Tests/GallangherProbabilityCalculator.Business.Tests.csproj",
+        "projectName": "GallangherProbabilityCalculator.Business.Tests",
+        "projectPath": "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business.Tests/GallangherProbabilityCalculator.Business.Tests.csproj",
+        "packagesPath": "/Users/rahulramesh/.nuget/packages/",
+        "outputPath": "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "crossTargeting": true,
+        "configFilePaths": [
+          "/Users/rahulramesh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/GallangherProbabilityCalculator.Business.csproj": {
+                "projectPath": "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/GallangherProbabilityCalculator.Business.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "JetBrains.Annotations": {
+              "target": "Package",
+              "version": "[2025.2.4, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[18.0.1, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/GallangherProbabilityCalculator.Business.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/GallangherProbabilityCalculator.Business.csproj",
+        "projectName": "GallangherProbabilityCalculator.Business",
+        "projectPath": "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/GallangherProbabilityCalculator.Business.csproj",
+        "packagesPath": "/Users/rahulramesh/.nuget/packages/",
+        "outputPath": "/Users/rahulramesh/Desktop/test/Gallager/GallagherCodeTest /GallangherProbabilityCalculator.Business/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/rahulramesh/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
